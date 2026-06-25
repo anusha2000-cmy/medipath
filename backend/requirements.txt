@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+networkx
+anthropic
+google-genai
+python-dotenv
+pydantic
